@@ -26,8 +26,14 @@ export class EmployeeListComponent implements OnInit {
   }
 
   delete(id: number) {
-    this.service.deleteEmployee(id).subscribe(() => {
-      this.load();
-    });
+  const confirmed = confirm('Are you sure you want to delete this employee?');
+
+  if (!confirmed) {
+    return;
   }
+
+  this.service.deleteEmployee(id).subscribe(() => {
+    this.load();
+  });
+}
 }
