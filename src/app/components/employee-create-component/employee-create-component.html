@@ -1,0 +1,9 @@
+<h2>Create Employee</h2>
+
+<form (ngSubmit)="save()">
+  <input placeholder="First Name" [(ngModel)]="employee.firstName" name="firstName"><br>
+  <input placeholder="Last Name" [(ngModel)]="employee.lastName" name="lastName"><br>
+  <input placeholder="Email" [(ngModel)]="employee.email" name="email"><br>
+
+  <button type="submit">Save</button>
+</form>
